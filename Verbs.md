@@ -9,3 +9,15 @@
 1. To drink	Beber	Drank
 1. To eat	Comer	Ate
 1. To feel	Sentir	Felt
+
+## Verbs - Day two
+1. To get	Receber/obter	Got
+1. To go	Ir	Went
+1. To have	Ter	Had
+1. To hear	Escutar	Heard
+1. To help	Ajudar	Helped
+1. To kiss	Beijar	Kissed
+1. To know	Saber	Knew
+1. To learn	Aprender	Learned
+1. To like	Gostar	Liked
+1. To live	Morar	Lived
